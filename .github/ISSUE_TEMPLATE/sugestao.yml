@@ -1,0 +1,16 @@
+name: Sugestão
+description: Uma ideia para melhorar o Kitsura Guard
+labels: [sugestão]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: A ideia
+      description: O que você gostaria que o Kitsura Guard fizesse ou fizesse diferente?
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Por quê
+      description: Que problema isso resolve no seu dia a dia?

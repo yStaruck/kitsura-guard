@@ -1,0 +1,37 @@
+name: Bug
+description: Algo não funcionou como deveria
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Obrigado! Quanto mais concreto, mais rápido dá para corrigir. Confira o relatório antes de anexar e apague linhas com algo pessoal."
+  - type: input
+    id: acao
+    attributes:
+      label: Ação
+      description: "Qual menu e opção? Ex.: 3 › Pastas órfãs"
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: O que você fez
+      placeholder: "1. Abri 3 › Pastas órfãs\n2. Marquei tudo\n3. Cliquei em Mandar para a Lixeira"
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que esperava e o que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: anexos
+    attributes:
+      label: Print e relatório
+      description: "Arraste o print e o .txt da pasta Relatorios (Arquivo › Abrir pasta de relatórios)."
+  - type: input
+    id: versao
+    attributes:
+      label: Versão e Windows
+      placeholder: "Ajuda › Sobre (ex.: 5.0.0) · Windows 11 23H2"
