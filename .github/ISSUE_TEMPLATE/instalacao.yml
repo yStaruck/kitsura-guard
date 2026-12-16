@@ -1,0 +1,39 @@
+name: Instalação / antivírus
+description: O instalador ou o app foi bloqueado, apagado ou marcado pelo antivírus
+labels: [instalacao]
+body:
+  - type: markdown
+    attributes:
+      value: "O Kitsura Guard é assinado e não envia nada para fora. Alerta de antivírus em app novo costuma ser falso positivo por reputação; com o nome exato da detecção dá para pedir a revisão ao fabricante. Veja também docs/ANTIVIRUS.md."
+  - type: input
+    id: av
+    attributes:
+      label: Antivírus
+      description: "Qual antivírus? (o app preenche o que o Windows informa)"
+    validations:
+      required: true
+  - type: input
+    id: deteccao
+    attributes:
+      label: Nome da detecção
+      description: "Como aparece no alerta ou na quarentena. Ex.: Trojan:Win32/Wacatac.B!ml"
+  - type: dropdown
+    id: quando
+    attributes:
+      label: Quando aconteceu
+      options: ["Ao baixar o instalador", "Ao rodar o instalador", "Ao abrir o app", "Durante uma ação (diga qual abaixo)", "Depois de atualizar"]
+    validations:
+      required: true
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: O que aconteceu
+      description: "Print do alerta ajuda muito. Apague o que for pessoal."
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Kitsura Guard
+  - type: input
+    id: windows
+    attributes:
+      label: Windows

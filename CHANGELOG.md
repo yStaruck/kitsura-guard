@@ -1,5 +1,17 @@
 # Novidades
 
+## 5.2.0: esculturas de código, varredura rápida de verdade e menos sustos com antivírus
+
+- **Esculturas de código.** As guardiãs deram lugar a três esculturas 3D feitas de comandos curtos (`ls`, `ping`, `sfc`…): mão, lírio vermelho e caveira. Elas giram devagar, reagem às tarefas (um plano de varredura sobe com o progresso, fica vermelho no alarme) e dá para arrastar para girar. Densidade em Configurações › Aparência; em PC mais fraco o app ajusta sozinho.
+- **Varredura Rápida em 1 a 2 minutos.** As verificações do Kitsura vêm primeiro; a varredura do Defender (ou do seu antivírus) fica no fim e é opcional: o console pergunta antes. O Defender não é mais interrompido sem perguntar.
+- **Purificar sob medida.** Mede cada categoria (navegadores, Windows Update, GPU, apps, chat, lojas de jogos, desenvolvimento, relatórios do kernel) e mostra quanto ocupa; você marca o que sai.
+- **Otimizar mais útil.** Liga o Modo de Jogo quando está desligado e, em PC de mesa, oferece desligar a hibernação para recuperar vários GB. Tudo desfaz pelo Histórico.
+- **Nada é removido sozinho.** Ameaças vão para a lista de revisão e para a quarentena; a Purificação profunda nunca esvazia a Lixeira, o Histórico de Arquivos, o `Windows.old` nem os pontos de restauração sem você marcar.
+- **Menos alertas de antivírus.** O motor inicia de forma comum, sem o padrão que o Kaspersky e o Avast estranhavam na instalação.
+- **Abertura nova** ao voltar ao app: um arco gigante atravessa a tela, se parte num bloco e numa bola, e os dois se condensam no selo 狐 e no ponto final de "KITSURA.". Com vinheta e grão de filme, nos dois temas. Se as animações do Windows estiverem desligadas, toca uma versão calma da mesma cena.
+- **Esculturas na paleta da marca:** marfim e ouro na luz, vermelho nas dobras, brilho neon no escuro e sombra projetada que gira com a peça.
+- **Enviar feedback** pelo menu Ajuda: abre a issue já com versão, Windows e antivírus preenchidos.
+
 ## 5.1.0: escudo com nota, rede medida e atualização em um clique
 
 - **Escudo com nota de proteção de 0 a 100.** Mostra o que está em ordem e o que é brecha (SMBv1, AutoPlay, conta Convidado, portas abertas...). Você marca o que corrigir e tudo pode ser desfeito pelo Histórico.

@@ -1,6 +1,6 @@
 # Política de Privacidade do Kitsura Guard
 
-*Versão 5.1.0 · vale para o app distribuído pelo GitHub e pela Microsoft Store.*
+*Versão 5.2.0 · vale para o app distribuído pelo GitHub e pela Microsoft Store.*
 
 **Resumo:** o Kitsura Guard não coleta, não envia e não vende dados pessoais. Não há conta, anúncios, telemetria nem servidor do projeto. Tudo o que o app lê e guarda fica no seu PC.
 
