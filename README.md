@@ -1,9 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/img/banner-light.png">
-  <img src="docs/img/banner-dark.png" alt="Kitsura Guard: segurança, limpeza e otimização do Windows" width="100%">
+  <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
+  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v5.2.1, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -21,11 +20,22 @@
 
 <br>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/topo/m/stats.svg">
+  <img src="docs/img/topo/stats.svg" alt="Em números: instalador de 5,8 MB, cerca de 0,7 GB de memória em uso, 9 ações no menu e 3 esculturas 3D." width="100%">
+</picture>
+
 <img src="docs/img/hero.webp" alt="O Kitsura Guard em ação: a janela principal com as esculturas de código (caveira, lírio e mão) nos temas escuro e claro" width="86%">
 
 <sub>[Instalar](#instalar-em-3-passos) · [Recursos](#recursos) · [FAQ](#perguntas-frequentes) · [Novidades](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## Novo na 5.2.1
+
+- **Leve de novo.** O brilho neon das esculturas era montado de um jeito que reservava cerca de 22 GB na placa de vídeo e podia travar o PC. Agora o app inteiro usa ~0,7 GB, com o mesmo visual.
+- **O carregamento é a abertura.** Enquanto o Windows pede permissão e o motor sobe, as formas viram o selo 狐 e o nome KITSURA., e a janela entra a partir daí.
+- **Versão certa.** Quem instalou pelo Setup via "5.1" no topo; corrigido.
 
 ## Novo na 5.2
 
@@ -201,6 +211,8 @@ O aviso aparece para programas novos, com poucos downloads e ainda sem assinatur
 <summary><b>Meu antivírus bloqueou ou apagou o instalador. E agora?</b></summary>
 
 Programa novo e ainda pouco baixado às vezes leva um alerta por reputação (falso positivo). Desde a 5.2, o motor inicia de forma comum (`-File`), sem o padrão que o Kaspersky e o Avast estranhavam. Se ainda assim acontecer, confira o SHA-256 (acima), restaure da quarentena do antivírus e [abra uma issue de Instalação/antivírus](https://github.com/yStaruck/kitsura-guard/issues/new?template=instalacao.yml) com o nome exato da detecção: com ele dá para pedir a revisão ao fabricante.
+
+**No Avast/AVG:** em vez de desligar a proteção, libere só o Kitsura: Menu › Configurações › Geral › **Exceções** › adicione `C:\Program Files\Kitsura Guard` e o Setup baixado. Pausar os Escudos fica como último recurso: por **10 minutos**, só com o SHA-256 conferido.
 </details>
 
 <details>
@@ -276,11 +288,27 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <br>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v5.2.1, free, Windows 10 and 11." width="100%">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/stats.svg">
+  <img src="docs/img/topo/en/stats.svg" alt="In numbers: 5.8 MB installer, about 0.7 GB of memory in use, 9 menu actions and 3 3D sculptures." width="100%">
+</picture>
+
 <img src="docs/img/hero.webp" alt="Kitsura Guard in action: the main window with the code sculptures (skull, lily and hand) in dark and light themes" width="86%">
 
 <sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## New in 5.2.1
+
+- **Light again.** The sculptures' neon glow was built in a way that reserved about 22 GB on the graphics card and could freeze the PC. The whole app now uses ~0.7 GB, with the same look.
+- **Loading is the opening.** While Windows asks for permission and the engine starts, the shapes become the 狐 seal and the KITSURA. name, and the window comes in from there.
+- **Right version.** Setup installs showed "5.1" at the top; fixed.
 
 ## New in 5.2
 
@@ -458,6 +486,8 @@ The warning shows up for new programs with few downloads and no paid code-signin
 <summary><b>My antivirus blocked or deleted the installer. What now?</b></summary>
 
 New programs with few downloads sometimes get a reputation-based alert (a false positive). Since 5.2 the engine starts in an ordinary way (`-File`), without the pattern Kaspersky and Avast flagged. If it still happens, check the SHA-256 (above), restore the file from your antivirus quarantine and [open an Install/antivirus issue](https://github.com/yStaruck/kitsura-guard/issues/new?template=instalacao.yml) with the exact detection name: with it we can ask the vendor for a review.
+
+**On Avast/AVG:** instead of turning protection off, allow only Kitsura: Menu › Settings › General › **Exceptions** › add `C:\Program Files\Kitsura Guard` and the downloaded Setup. Pausing the Shields is a last resort: for **10 minutes**, and only after checking the SHA-256.
 </details>
 
 <details>

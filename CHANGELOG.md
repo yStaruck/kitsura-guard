@@ -1,5 +1,11 @@
 # Novidades
 
+## 5.2.1: leve de novo, carregamento com a abertura e versão certa
+- **Fim dos travamentos do PC.** O brilho neon das esculturas era montado de um jeito que reservava cerca de 22 GB na placa de vídeo. Agora o app inteiro usa ~0,7 GB de memória, com o mesmo visual.
+- **O carregamento é a abertura do Kitsura.** As formas viram o selo 狐 e o nome KITSURA. enquanto o motor sobe, com o passo atual embaixo da marca. Toca mesmo com as animações do Windows desligadas; Modo leve e Animações "Reduzidas" usam a versão calma.
+- **Versão certa** no topo e em Configurações › Sobre para quem instalou pelo Setup (aparecia 5.1).
+- FAQ: como liberar o Kitsura no Avast/AVG sem desligar o antivírus.
+
 ## 5.2.0: esculturas de código, varredura rápida de verdade e menos sustos com antivírus
 
 - **Esculturas de código.** As guardiãs deram lugar a três esculturas 3D feitas de comandos curtos (`ls`, `ping`, `sfc`…): mão, lírio vermelho e caveira. Elas giram devagar, reagem às tarefas (um plano de varredura sobe com o progresso, fica vermelho no alarme) e dá para arrastar para girar. Densidade em Configurações › Aparência; em PC mais fraco o app ajusta sozinho.
