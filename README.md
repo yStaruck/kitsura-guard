@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v5.2.3, gratuito, Windows 10 e 11." width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.3, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -33,6 +33,10 @@
 <sub>[Instalar](#instalar-em-3-passos) · [Recursos](#recursos) · [FAQ](#perguntas-frequentes) · [Novidades](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## Novo na 0.5.3
+
+- **Numeração de beta.** O Kitsura Guard ainda é beta, e a versão passa a dizer isso: a 0.5.3 vem depois da 5.2.3. Se você usa a 5.2.3 ou anterior, baixe a 0.5.3 uma vez por esta página; depois as atualizações voltam a chegar pelo aplicativo.
 
 ## Novo na 5.2.3
 
@@ -221,7 +225,7 @@ Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura compl
 Para conferir que o arquivo é exatamente o que foi publicado, compare o resultado abaixo com o `.sha256` da mesma Release (devem ser idênticos):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v5.2.3.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v0.5.3.exe -Algorithm SHA256).Hash
 ```
 
 Se for diferente, não abra: baixe de novo e avise pelo [SECURITY.md](SECURITY.md).
@@ -317,7 +321,7 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v5.2.3, free, Windows 10 and 11." width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v0.5.3, free, Windows 10 and 11." width="100%">
 </picture>
 
 <picture>
@@ -333,6 +337,10 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 <sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## New in 0.5.3
+
+- **Beta numbering.** Kitsura Guard is still in beta, and the version now says so: 0.5.3 comes after 5.2.3. If you run 5.2.3 or earlier, download 0.5.3 once from this page; after that, updates arrive inside the app again.
 
 ## New in 5.2.3
 
@@ -523,7 +531,7 @@ Light or dark theme, sculpture and density (Light, Normal, High), full, short or
 To confirm the file is exactly what was published, compare the result below with the `.sha256` from the same Release (they must match):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v5.2.3.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v0.5.3.exe -Algorithm SHA256).Hash
 ```
 
 If it differs, don't run it: download it again and report it as described in [SECURITY.md](SECURITY.md).

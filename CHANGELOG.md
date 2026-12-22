@@ -1,5 +1,11 @@
 # Novidades
 
+## 0.5.3: numeração de beta
+
+- O Kitsura Guard ainda é beta, e a versão passa a dizer isso. A 0.5.3 vem depois da 5.2.3; as antigas mantêm o número com que saíram.
+- O atualizador e o Setup entendem as duas numerações e não oferecem a volta para uma versão antiga.
+- **Quem usa a 5.2.3 ou anterior** precisa baixar a 0.5.3 uma vez pela página.
+
 ## 5.2.3: família
 
 - **Ícone redesenhado em vetor:** a mesma arte, um pouco maior, sem os riscos brancos e nítida de 16 a 1024 pixels.
