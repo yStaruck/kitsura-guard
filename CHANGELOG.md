@@ -1,5 +1,20 @@
 # Novidades
 
+## 5.2.2: seu jogo fica, e o que sair volta
+
+- **Jogos, mods e programas não vêm mais marcados** em Arquivos parados, pastas órfãs, limpeza de unidade e ameaças. Aparecem com um selo, e quem decide é você.
+- **Conferir antes de tirar.** Uma última tela mostra o que sai, de onde, o motivo e o destino. Ao terminar, **Restaurar agora** traz de volta o que foi para a Lixeira ou a quarentena.
+- **Pendrives não têm Lixeira:** o que sai de um pendrive fica guardado no PC e pode ser devolvido.
+- **Desinstalar** nunca apaga arquivos seus que estejam na pasta do Kitsura: eles ficam, e o app avisa.
+- **Neutralizar ameaças** vale só para as que você marcou. Antes, o pedido ao Defender alcançava todas as ativas.
+- **Purificar sob medida** voltou a aplicar: parava com erro na 5.2.0 e na 5.2.1.
+- **Histórico** restaura direto da Lixeira, sem sobrescrever nada, e devolve o que foi recolhido de um pendrive.
+- **Abertura de cerca de 6 segundos** em qualquer PC, com o console mostrando as etapas. Clique ou `Esc` pula.
+- **Setup:** instala mesmo com restos de uma desinstalação anterior na pasta, e a arte da gueixa ficou nítida.
+- **Console** explica cada aviso, e tarefas podem entrar numa fila.
+- **Esculturas refeitas:** cor e volume próprios em cada peça, nos dois temas, comandos correndo como num terminal e scanner novo. A roda do mouse aproxima; dois cliques voltam ao normal.
+- **Beleza por padrão:** tudo vem ligado, e o modo Leve e as animações Reduzidas mantêm cores, sombra e scanner.
+
 ## 5.2.1: leve de novo, carregamento com a abertura e versão certa
 - **Fim dos travamentos do PC.** O brilho neon das esculturas era montado de um jeito que reservava cerca de 22 GB na placa de vídeo. Agora o app inteiro usa ~0,7 GB de memória, com o mesmo visual.
 - **O carregamento é a abertura do Kitsura.** As formas viram o selo 狐 e o nome KITSURA. enquanto o motor sobe, com o passo atual embaixo da marca. Toca mesmo com as animações do Windows desligadas; Modo leve e Animações "Reduzidas" usam a versão calma.

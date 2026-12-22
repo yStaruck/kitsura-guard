@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v5.2.1, gratuito, Windows 10 e 11." width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v5.2.2, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -22,26 +22,32 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/stats.svg">
-  <img src="docs/img/topo/stats.svg" alt="Em números: instalador de 5,8 MB, cerca de 0,7 GB de memória em uso, 9 ações no menu e 3 esculturas 3D." width="100%">
+  <img src="docs/img/topo/stats.svg" alt="Em números: instalador de 6,1 MB, cerca de 0,7 GB de memória em uso, 49 funcionalidades e 3 esculturas 3D." width="100%">
 </picture>
 
-<img src="docs/img/hero.webp" alt="O Kitsura Guard em ação: a janela principal com as esculturas de código (caveira, lírio e mão) nos temas escuro e claro" width="86%">
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/hero-m.webp">
+  <img src="docs/img/hero.webp" alt="O Kitsura Guard em ação, com dados de exemplo: uma varredura do começo ao fim, a conferência antes de tirar um arquivo, o tema claro e as telas para instalar Windows e Linux" width="86%">
+</picture>
 
 <sub>[Instalar](#instalar-em-3-passos) · [Recursos](#recursos) · [FAQ](#perguntas-frequentes) · [Novidades](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
 
-## Novo na 5.2.1
+## Novo na 5.2.2
 
-- **Leve de novo.** O brilho neon das esculturas era montado de um jeito que reservava cerca de 22 GB na placa de vídeo e podia travar o PC. Agora o app inteiro usa ~0,7 GB, com o mesmo visual.
-- **O carregamento é a abertura.** Enquanto o Windows pede permissão e o motor sobe, as formas viram o selo 狐 e o nome KITSURA., e a janela entra a partir daí.
-- **Versão certa.** Quem instalou pelo Setup via "5.1" no topo; corrigido.
+- **Seu jogo fica.** O que parece jogo, mod ou programa em uso não vem mais marcado para sair. Uma última tela mostra o quê, de onde e por quê, e o aviso **Restaurar agora** traz de volta o que foi para a Lixeira ou a quarentena.
+- **Purificar sob medida** voltou a aplicar o que você marca (parava com erro na 5.2.0 e na 5.2.1).
+- **Abertura para ver inteira.** Cerca de 6 segundos em qualquer PC, com o console mostrando cada etapa. Um clique ou `Esc` pula.
+- **Reinstalar sem erro.** O Setup aceita a pasta com restos de uma desinstalação anterior.
+- **Console que explica.** Clique num aviso para saber o motivo e o que fazer; escolha outra tarefa e ela entra na fila.
+- **Esculturas refeitas.** Cor e volume próprios em cada peça, comandos correndo como num terminal e um scanner que acende o que já foi conferido. A **roda do mouse** aproxima; dois cliques voltam ao normal.
 
 ## Novo na 5.2
 
 <table>
 <tr>
-<td width="48%"><img src="docs/img/abertura.webp" alt="A nova abertura curta: um arco gigante atravessa a tela, se parte num bloco e numa bola, e os dois se dobram no selo 狐 e no ponto final de KITSURA., nos temas escuro e claro" width="100%"></td>
+<td width="48%"><img src="docs/img/abertura.webp" alt="A abertura: formas gigantes atravessam a tela e viram o selo 狐 e o ponto final de KITSURA; embaixo, um console mostra cada etapa, nos temas escuro e claro" width="100%"></td>
 <td>
 
 **Esculturas de código.** Mão, lírio vermelho e caveira feitos de comandos que brilham (`ls`, `ping`, `sfc`…), no marfim, ouro e vermelho da marca, com neon e uma sombra que gira junto.
@@ -62,15 +68,17 @@
 
 <div align="center">
 <img src="docs/img/esculturas.webp" alt="As três esculturas girando: caveira no tema escuro, lírio vermelho no claro e mão no escuro" width="100%">
-<br><sub>As esculturas giram devagar, reagem às tarefas e podem ser arrastadas. Arte gerada em tempo real (WebGL2), sem vídeo.</sub>
+<br><sub>As esculturas giram devagar, reagem às tarefas e podem ser arrastadas ou aproximadas com a roda do mouse. Arte gerada em tempo real (WebGL2), sem vídeo.</sub>
 </div>
 
 ## Recursos
 
-Clique para abrir cada módulo. Todos seguem a mesma regra: **analisar, você revisar, só então aplicar.**
+Clique para abrir cada módulo. Todos seguem a mesma regra: **analisar, você revisar, só então aplicar.** As telas usam dados de exemplo. A [lista completa](FUNCIONALIDADES.md) tem 49 funcionalidades.
 
 <details open>
 <summary><b>1 · Varredura</b> — procura vírus e ameaças nas unidades que você escolher</summary>
+
+<img src="docs/img/varredura.webp" alt="Varredura rápida concluída, com a escultura e o console mostrando cada etapa" width="100%">
 
 A **Rápida** leva de 1 a 2 minutos: primeiro as verificações do próprio Kitsura, depois, se você quiser, a varredura do Microsoft Defender (ou do seu antivírus); o console pergunta antes. Nada é removido sozinho: o que for achado aparece em **Ameaças detectadas** para você revisar e vai para a **quarentena**, numa pasta só de administradores, de onde dá para restaurar ou apagar de vez.
 </details>
@@ -78,17 +86,23 @@ A **Rápida** leva de 1 a 2 minutos: primeiro as verificações do próprio Kits
 <details>
 <summary><b>2 · Purificar</b> — temporários, caches e restos do Windows</summary>
 
+<img src="docs/img/purificar.webp" alt="Purificar sob medida: cada categoria com o espaço que ocupa e uma caixa para marcar" width="100%">
+
 Três modos: **Rápida**, **Profunda** e **Sob medida**, que mede cada categoria (navegadores, Windows Update, GPU, apps, Teams/Slack/Zoom, lojas de jogos, caches de desenvolvimento, relatórios do kernel) e mostra quanto ocupa antes de você escolher o que sai. Senhas, cookies e Downloads ficam intactos, e a limpeza nunca esvazia a Lixeira, o Histórico de Arquivos, o `Windows.old` nem os pontos de restauração sem você marcar.
 </details>
 
 <details>
 <summary><b>3 · Caça-fantasmas</b> — arquivos esquecidos, restos de programas e apps sem uso</summary>
 
-Encontra o que sobrou de programas desinstalados e o que você não usa há muito tempo. Nada é apagado sem você marcar.
+<img src="docs/img/fantasmas.webp" alt="Conferir antes de tirar: itens de jogo e de programa sinalizados, com a origem e o destino de cada um" width="100%">
+
+Encontra o que sobrou de programas desinstalados e o que você não usa há muito tempo. Jogos, mods e programas aparecem com um selo e desmarcados. Nada sai sem você marcar e conferir, e o que vai para a Lixeira volta por **Restaurar**.
 </details>
 
 <details>
 <summary><b>4 · Processos</b> — o que está rodando agora</summary>
+
+<img src="docs/img/processos.webp" alt="Processos ao vivo: CPU, memória, tipo e assinatura de cada programa" width="100%">
 
 CPU, memória e assinatura digital de cada processo, para você saber o que é do Windows, o que é seu e o que merece desconfiança.
 </details>
@@ -96,29 +110,31 @@ CPU, memória e assinatura digital de cada processo, para você saber o que é d
 <details>
 <summary><b>5 · Privacidade</b> — cookies de rastreio, site a site, sem deslogar você</summary>
 
+<img src="docs/img/privacidade.webp" alt="Cookies site a site: rastreadores marcados e contas protegidas" width="100%">
+
 Revisa os cookies de rastreio um a um, com **backup cifrado** antes de remover. Google, bancos e redes sociais ficam protegidos.
 </details>
 
 <details>
-<summary><b>6 · Escudo</b> <sup>novo na 5.1</sup> — nota de proteção de 0 a 100</summary>
+<summary><b>6 · Escudo</b> — nota de proteção de 0 a 100</summary>
 
-<img src="docs/img/escudo.png" alt="Escudo: quadro antes e depois com a nota de proteção subindo de 71 para 92 (exemplo)" width="100%">
+<img src="docs/img/escudo.webp" alt="Escudo: quadro antes e depois com a nota de proteção subindo de 71 para 92 (exemplo)" width="100%">
 
-Mede antivírus, firewall, atualizações, UAC, SmartScreen, Área de Trabalho Remota, AutoPlay, SMBv1 e portas abertas. Você marca o que corrigir e vê o **antes × depois**. Tudo tem **Desfazer** no Histórico. <sub>(Imagem de exemplo com dados ilustrativos.)</sub>
+Mede antivírus, firewall, atualizações, UAC, SmartScreen, Área de Trabalho Remota, AutoPlay, SMBv1 e portas abertas. Você marca o que corrigir e vê o **antes × depois**. Tudo tem **Desfazer** no Histórico.
 </details>
 
 <details>
-<summary><b>7 · Otimizar</b> <sup>mais completo na 5.1</sup> — fecha o que roda à toa</summary>
+<summary><b>7 · Otimizar</b> — fecha o que roda à toa</summary>
 
-<img src="docs/img/otimizar.png" alt="Otimizar: quadro antes e depois com memória livre, processos e itens de inicialização (exemplo)" width="100%">
+<img src="docs/img/otimizar.webp" alt="Otimizar: quadro antes e depois com memória livre, processos e itens de inicialização (exemplo)" width="100%">
 
-Enxuga a inicialização, ajusta o **plano de energia**, liga o **Modo de Jogo**, oferece desligar a **hibernação** em PC de mesa (vários GB de volta), desativa tarefas de **atualizadores de terceiros** e passa serviços de terceiros para **Manual**. Mostra o **tempo de inicialização** do Windows antes e depois, e cada ajuste pode ser desfeito. Sistema, antivírus e drivers nunca entram na lista. <sub>(Imagem de exemplo com dados ilustrativos.)</sub>
+Enxuga a inicialização, ajusta o **plano de energia**, liga o **Modo de Jogo**, oferece desligar a **hibernação** em PC de mesa (vários GB de volta), desativa tarefas de **atualizadores de terceiros** e passa serviços de terceiros para **Manual**. Mostra o **tempo de inicialização** do Windows antes e depois, e cada ajuste pode ser desfeito. Sistema, antivírus e drivers nunca entram na lista.
 </details>
 
 <details>
-<summary><b>8 · Rede</b> <sup>novo na 5.1</sup> — downloads e páginas mais rápidos, com medição</summary>
+<summary><b>8 · Rede</b> — downloads e páginas mais rápidos, com medição</summary>
 
-<img src="docs/img/rede.png" alt="Rede: analisar e acelerar, desfazer ajustes e reparar conexão" width="100%">
+<img src="docs/img/rede.webp" alt="Rede: analisar e acelerar, desfazer ajustes e reparar conexão" width="100%">
 
 Testa cabo/Wi-Fi e internet, mede o **bufferbloat** (ping com a conexão cheia), escolhe o DNS mais rápido e oferece **DNS sobre HTTPS**. Também ajusta a economia de energia do adaptador, mostra o **antes × depois** e tem o **Reparar conexão** (Winsock, TCP/IP, DHCP e cache de DNS).
 </details>
@@ -126,11 +142,15 @@ Testa cabo/Wi-Fi e internet, mede o **bufferbloat** (ping com a conexão cheia),
 <details>
 <summary><b>9 · Drivers</b> — instalador inteligente, só fontes oficiais</summary>
 
+<img src="docs/img/drivers.webp" alt="Drivers: versão atual e versão oferecida pelo Windows Update" width="100%">
+
 Procura atualizações no Windows Update e nos sites dos fabricantes, e faz **backup dos drivers atuais** antes de instalar qualquer coisa.
 </details>
 
 <details>
 <summary><b>0 · Máquina</b> — as peças do seu PC e o que dá para melhorar</summary>
+
+<img src="docs/img/maquina.webp" alt="Máquina: processador, memória, vídeo, discos e rede num só lugar" width="100%">
 
 Processador, memória, discos, rede e proteção num só lugar, com dicas do que vale a pena melhorar.
 </details>
@@ -138,7 +158,7 @@ Processador, memória, discos, rede e proteção num só lugar, com dicas do que
 <details>
 <summary><b>S · Sistemas</b> — instalar Windows ou Linux a partir das fontes oficiais</summary>
 
-<img src="docs/img/sistemas.png" alt="Sistemas: páginas oficiais da Microsoft para Windows 11, 11 ARM, 10, Enterprise e Server" width="100%">
+<img src="docs/img/sistemas.webp" alt="Sistemas: páginas oficiais da Microsoft para Windows 11, 11 ARM, 10, Enterprise e Server" width="100%">
 
 Links oficiais para **Windows 11, 11 ARM, 10, Enterprise e Server**, mais cartões informativos sobre o fim do suporte do **Windows 7 e 8.1**. Para Linux, instala via **WSL** ou grava um pendrive depois de conferir o SHA-256 da ISO com o arquivo oficial.
 </details>
@@ -146,25 +166,27 @@ Links oficiais para **Windows 11, 11 ARM, 10, Enterprise e Server**, mais cartõ
 <details>
 <summary><b>R · Histórico</b> — a linha do tempo de tudo que foi feito</summary>
 
+<img src="docs/img/historico.webp" alt="Histórico: linha do tempo com os botões Restaurar e Desfazer" width="100%">
+
 Cada ação aplicada aparece com data e, quando dá, um botão **Desfazer**. Os relatórios ficam na pasta `Relatorios` e nunca levam senhas.
 </details>
 
 <details>
 <summary><b>C · Check-up</b> — nota geral do PC</summary>
 
-<img src="docs/img/checkup.png" alt="Check-up do PC com nota geral e lista do que merece atenção" width="100%">
+<img src="docs/img/checkup.webp" alt="Check-up do PC com nota geral e lista do que merece atenção" width="100%">
 
 Lê proteção, discos, estabilidade, drivers, Windows, desempenho e bateria, e dá uma **nota de 0 a 100** com o que merece atenção. O botão *Resolver* abre a tela certa. Inclui o **Diagnóstico de falhas**, que explica em português o que o Windows registrou (placa de vídeo, tela azul, desligamentos) e o que fazer:
 
-<img src="docs/img/diagnostico.png" alt="Diagnóstico de falhas explicando causas prováveis e o que fazer" width="100%">
+<img src="docs/img/diagnostico.webp" alt="Diagnóstico de falhas explicando causas prováveis e o que fazer" width="100%">
 </details>
 
 <details>
 <summary><b>⚙ Configurações</b> — tema, abertura, permissões e atualização</summary>
 
-<img src="docs/img/configuracoes.png" alt="Configurações: Geral, Aparência, Permissões, Dados e privacidade e Sobre" width="100%">
+<img src="docs/img/configuracoes.webp" alt="Configurações: Geral, Aparência, Permissões, Dados e privacidade e Sobre" width="100%">
 
-Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura completa ou curta, **Iniciar com o Windows** e, em *Sobre*, as opções de **atualização** (tecla `,` ou o ⚙ da barra).
+Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura completa, curta ou desligada, **Iniciar com o Windows** e, em *Sobre*, as opções de **atualização** (tecla `,` ou o ⚙ da barra).
 </details>
 
 
@@ -177,7 +199,7 @@ Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura compl
 | Registra tudo no **Histórico**, com Desfazer quando possível | Ligar ou desligar o firewall do Windows por conta própria |
 | Faz backup antes de mexer (cookies, drivers, rede) | Enviar dados seus: sem telemetria, sem conta, sem anúncios |
 | Convive com o Defender e com antivírus de terceiros | Instalar drivers ou atualizações de fontes que não sejam oficiais |
-| Roda inteiro no seu PC; só se conecta quando você pede | Mexer nas suas senhas ou na restauração do sistema |
+| Roda inteiro no seu PC; só se conecta quando você pede e, uma vez por dia, para ver se há versão nova (dá para desligar) | Mexer nas suas senhas ou na restauração do sistema |
 
 ## Instalar em 3 passos
 
@@ -187,14 +209,14 @@ Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura compl
 2. **SmartScreen:** se aparecer *"O Windows protegeu o computador"*, clique em **Mais informações → Executar assim mesmo**. Depois confirme o aviso do Windows (UAC): o motor precisa de administrador para examinar e limpar o sistema.
 3. Escolha **Instalação rápida**. Pronto.
 
-> **Já tem a 5.0 ou mais nova?** A partir da 5.1, as atualizações vêm **dentro do app**, em um clique, sem o aviso do SmartScreen.
+> **Já tem o Kitsura?** Da 5.1 em diante, as atualizações vêm **dentro do app**. Se a sua versão não conseguir se atualizar, baixe o Setup acima e instale por cima: seus dados, a quarentena e o Histórico ficam.
 
 **Requisitos:** Windows 10 21H2 ou superior, ou Windows 11, 64 bits, e o Microsoft WebView2 (o Setup instala se faltar, com internet). Vindo da Varredura (v4.x)? O Setup migra seus dados e nada é perdido.
 
 Para conferir que o arquivo é exatamente o que foi publicado, compare o resultado abaixo com o `.sha256` da mesma Release (devem ser idênticos):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v5.2.0.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v5.2.2.exe -Algorithm SHA256).Hash
 ```
 
 Se for diferente, não abra: baixe de novo e avise pelo [SECURITY.md](SECURITY.md).
@@ -290,31 +312,37 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v5.2.1, free, Windows 10 and 11." width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v5.2.2, free, Windows 10 and 11." width="100%">
 </picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/stats.svg">
-  <img src="docs/img/topo/en/stats.svg" alt="In numbers: 5.8 MB installer, about 0.7 GB of memory in use, 9 menu actions and 3 3D sculptures." width="100%">
+  <img src="docs/img/topo/en/stats.svg" alt="In numbers: 6.1 MB installer, about 0.7 GB of memory in use, 49 features and 3 3D sculptures." width="100%">
 </picture>
 
-<img src="docs/img/hero.webp" alt="Kitsura Guard in action: the main window with the code sculptures (skull, lily and hand) in dark and light themes" width="86%">
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/hero-m.webp">
+  <img src="docs/img/hero.webp" alt="Kitsura Guard in action, with sample data: a scan from start to finish, the check before a file is removed, the light theme and the screens to install Windows and Linux" width="86%">
+</picture>
 
 <sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
 
-## New in 5.2.1
+## New in 5.2.2
 
-- **Light again.** The sculptures' neon glow was built in a way that reserved about 22 GB on the graphics card and could freeze the PC. The whole app now uses ~0.7 GB, with the same look.
-- **Loading is the opening.** While Windows asks for permission and the engine starts, the shapes become the 狐 seal and the KITSURA. name, and the window comes in from there.
-- **Right version.** Setup installs showed "5.1" at the top; fixed.
+- **Your game stays.** Anything that looks like a game, a mod or a program in use is no longer ticked for removal. A last screen shows what goes, from where and why, and **Restore now** brings back what went to the Recycle Bin or quarantine.
+- **Custom Purify** applies what you tick again (it stopped with an error in 5.2.0 and 5.2.1).
+- **An opening you can actually watch.** About 6 seconds on any PC, with a console showing each step. A click or `Esc` skips it.
+- **Reinstall without errors.** Setup accepts a folder with leftovers from a previous uninstall.
+- **A console that explains.** Click a warning to see why it matters and what to do; pick another task and it joins the queue.
+- **Sculptures reworked.** Each piece has its own color and depth, commands typing like a terminal and a scanner that lights up what was checked. The **mouse wheel** zooms in; a double click resets.
 
 ## New in 5.2
 
 <table>
 <tr>
-<td width="48%"><img src="docs/img/abertura.webp" alt="The new short opening: a giant arc sweeps across, splits into a block and a dot, and they fold into the 狐 seal and the full stop of KITSURA., in dark and light themes" width="100%"></td>
+<td width="48%"><img src="docs/img/abertura.webp" alt="The opening: giant shapes sweep across and fold into the 狐 seal and the full stop of KITSURA; below, a console shows each step, in dark and light themes" width="100%"></td>
 <td>
 
 **Code sculptures.** A hand, a red lily and a skull made of glowing command-line words (`ls`, `ping`, `sfc`…), in the brand's ivory, gold and red, with neon and a shadow that turns with them.
@@ -335,17 +363,19 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <div align="center">
 <img src="docs/img/esculturas.webp" alt="The three sculptures spinning: the skull in the dark theme, the red lily in the light theme and the hand in the dark theme" width="100%">
-<br><sub>The sculptures spin slowly, react to tasks and can be dragged around. Rendered live (WebGL2), not a video.</sub>
+<br><sub>The sculptures spin slowly, react to tasks and can be dragged around or zoomed with the mouse wheel. Rendered live (WebGL2), not a video.</sub>
 </div>
 
 > The app interface is in Brazilian Portuguese for now. More languages are on the roadmap.
 
 ## Features
 
-Click a module to expand it. They all follow the same rule: **analyze, you review, only then apply.**
+Click a module to expand it. They all follow the same rule: **analyze, you review, only then apply.** Screens show sample data. The [full list](FUNCIONALIDADES.md) has 49 features.
 
 <details open>
 <summary><b>1 · Scan</b> — looks for viruses and threats on the drives you choose</summary>
+
+<img src="docs/img/varredura.webp" alt="Quick scan finished, with the sculpture and the console showing each step" width="100%">
 
 The **Quick** scan takes 1 to 2 minutes: Kitsura's own checks first, then, if you want, a Microsoft Defender scan (or your antivirus); the console asks before starting it. Nothing is removed automatically: findings show up under **Threats detected** for you to review and go to **quarantine**, an admin-only folder where you can restore them or delete them for good.
 </details>
@@ -353,17 +383,23 @@ The **Quick** scan takes 1 to 2 minutes: Kitsura's own checks first, then, if yo
 <details>
 <summary><b>2 · Purify</b> — temp files, caches and Windows leftovers</summary>
 
+<img src="docs/img/purificar.webp" alt="Custom Purify: each category with the space it takes and a checkbox" width="100%">
+
 Three modes: **Quick**, **Deep** and **Custom**, which measures every category (browsers, Windows Update, GPU, apps, Teams/Slack/Zoom, game stores, developer caches, kernel reports) and shows its size before you choose what goes. Passwords, cookies and Downloads are left alone, and cleanup never empties the Recycle Bin, File History, `Windows.old` or restore points unless you tick them.
 </details>
 
 <details>
 <summary><b>3 · Ghost hunter</b> — forgotten files, program leftovers and unused apps</summary>
 
-Finds what uninstalled programs left behind and what you haven't used in a long time. Nothing is deleted unless you tick it.
+<img src="docs/img/fantasmas.webp" alt="Check before removing: game and program items flagged, with where each comes from and goes" width="100%">
+
+Finds what uninstalled programs left behind and what you haven't used in a long time. Games, mods and programs carry a badge and start unticked. Nothing goes unless you tick and confirm it, and what goes to the Recycle Bin comes back with **Restore**.
 </details>
 
 <details>
 <summary><b>4 · Processes</b> — what is running right now</summary>
+
+<img src="docs/img/processos.webp" alt="Live processes: CPU, memory, type and signature of each program" width="100%">
 
 CPU, memory and digital signature of every process, so you know what belongs to Windows, what is yours and what deserves suspicion.
 </details>
@@ -371,29 +407,31 @@ CPU, memory and digital signature of every process, so you know what belongs to 
 <details>
 <summary><b>5 · Privacy</b> — tracking cookies, site by site, without logging you out</summary>
 
+<img src="docs/img/privacidade.webp" alt="Cookies site by site: trackers ticked and accounts protected" width="100%">
+
 Reviews tracking cookies one by one, with an **encrypted backup** before removal. Google, banks and social networks stay protected.
 </details>
 
 <details>
 <summary><b>6 · Shield</b> — protection score from 0 to 100</summary>
 
-<img src="docs/img/escudo.png" alt="Shield: before and after panel with the protection score going from 71 to 92 (example)" width="100%">
+<img src="docs/img/escudo.webp" alt="Shield: before and after panel with the protection score going from 71 to 92 (example)" width="100%">
 
-Checks antivirus, firewall, updates, UAC, SmartScreen, Remote Desktop, AutoPlay, SMBv1 and open ports. You tick what to fix and see the **before × after**. Everything can be **undone** from History. <sub>(Example image with illustrative data.)</sub>
+Checks antivirus, firewall, updates, UAC, SmartScreen, Remote Desktop, AutoPlay, SMBv1 and open ports. You tick what to fix and see the **before × after**. Everything can be **undone** from History.
 </details>
 
 <details>
 <summary><b>7 · Optimize</b> — closes what runs for nothing</summary>
 
-<img src="docs/img/otimizar.png" alt="Optimize: before and after panel with free memory, processes and startup items (example)" width="100%">
+<img src="docs/img/otimizar.webp" alt="Optimize: before and after panel with free memory, processes and startup items (example)" width="100%">
 
-Trims startup, tunes the **power plan**, turns on **Game Mode**, offers to turn off **hibernation** on desktops (several GB back), disables **third-party updater** tasks and sets third-party services to **Manual**. Shows Windows **boot time** before and after, and every tweak can be undone. System, antivirus and driver items never make the list. <sub>(Example image with illustrative data.)</sub>
+Trims startup, tunes the **power plan**, turns on **Game Mode**, offers to turn off **hibernation** on desktops (several GB back), disables **third-party updater** tasks and sets third-party services to **Manual**. Shows Windows **boot time** before and after, and every tweak can be undone. System, antivirus and driver items never make the list.
 </details>
 
 <details>
 <summary><b>8 · Network</b> — faster downloads and pages, measured</summary>
 
-<img src="docs/img/rede.png" alt="Network: analyze and speed up, undo tweaks and repair connection" width="100%">
+<img src="docs/img/rede.webp" alt="Network: analyze and speed up, undo tweaks and repair connection" width="100%">
 
 Tests cable/Wi-Fi and internet, measures **bufferbloat** (ping under load), picks the fastest DNS and offers **DNS over HTTPS**. It also tunes the adapter's power saving, shows the **before × after** and has **Repair connection** (Winsock, TCP/IP, DHCP and DNS cache).
 </details>
@@ -401,11 +439,15 @@ Tests cable/Wi-Fi and internet, measures **bufferbloat** (ping under load), pick
 <details>
 <summary><b>9 · Drivers</b> — smart installer, official sources only</summary>
 
+<img src="docs/img/drivers.webp" alt="Drivers: current version and the one offered by Windows Update" width="100%">
+
 Looks for updates in Windows Update and on manufacturer sites, and **backs up your current drivers** before installing anything.
 </details>
 
 <details>
 <summary><b>0 · Machine</b> — your PC's parts and what is worth upgrading</summary>
+
+<img src="docs/img/maquina.webp" alt="Machine: processor, memory, graphics, disks and network in one place" width="100%">
 
 Processor, memory, disks, network and protection in one place, with tips on what is worth improving.
 </details>
@@ -413,7 +455,7 @@ Processor, memory, disks, network and protection in one place, with tips on what
 <details>
 <summary><b>S · Systems</b> — install Windows or Linux from official sources</summary>
 
-<img src="docs/img/sistemas.png" alt="Systems: official Microsoft pages for Windows 11, 11 ARM, 10, Enterprise and Server" width="100%">
+<img src="docs/img/sistemas.webp" alt="Systems: official Microsoft pages for Windows 11, 11 ARM, 10, Enterprise and Server" width="100%">
 
 Official links for **Windows 11, 11 ARM, 10, Enterprise and Server**, plus info cards on the end of support for **Windows 7 and 8.1**. For Linux, installs through **WSL** or writes a USB drive after checking the ISO's SHA-256 against the official file.
 </details>
@@ -421,25 +463,27 @@ Official links for **Windows 11, 11 ARM, 10, Enterprise and Server**, plus info 
 <details>
 <summary><b>R · History</b> — a timeline of everything that was done</summary>
 
+<img src="docs/img/historico.webp" alt="History: a timeline with Restore and Undo buttons" width="100%">
+
 Every applied action shows up with its date and, when possible, an **Undo** button. Reports are kept in the `Relatorios` folder and never include passwords.
 </details>
 
 <details>
 <summary><b>C · Check-up</b> — an overall score for your PC</summary>
 
-<img src="docs/img/checkup.png" alt="PC check-up with an overall score and a list of what needs attention" width="100%">
+<img src="docs/img/checkup.webp" alt="PC check-up with an overall score and a list of what needs attention" width="100%">
 
 Reads protection, disks, stability, drivers, Windows, performance and battery, and gives a **score from 0 to 100** with what needs attention. The *Fix* button opens the right screen. Includes **Crash diagnosis**, which explains in plain language what Windows logged (graphics card, blue screens, shutdowns) and what to do:
 
-<img src="docs/img/diagnostico.png" alt="Crash diagnosis explaining likely causes and what to do" width="100%">
+<img src="docs/img/diagnostico.webp" alt="Crash diagnosis explaining likely causes and what to do" width="100%">
 </details>
 
 <details>
 <summary><b>⚙ Settings</b> — theme, opening, permissions and updates</summary>
 
-<img src="docs/img/configuracoes.png" alt="Settings: General, Appearance, Permissions, Data and privacy, and About" width="100%">
+<img src="docs/img/configuracoes.webp" alt="Settings: General, Appearance, Permissions, Data and privacy, and About" width="100%">
 
-Light or dark theme, sculpture and density (Light, Normal, High), full or short opening, **Start with Windows** and, under *About*, the **update** options (`,` key or the ⚙ in the bar).
+Light or dark theme, sculpture and density (Light, Normal, High), full, short or no opening, **Start with Windows** and, under *About*, the **update** options (`,` key or the ⚙ in the bar).
 </details>
 
 
@@ -452,7 +496,7 @@ Light or dark theme, sculpture and density (Light, Normal, High), full or short 
 | Logs everything in **History**, with Undo when possible | Turn the Windows firewall on or off on its own |
 | Backs up before changing things (cookies, drivers, network) | Send your data anywhere: no telemetry, no account, no ads |
 | Works alongside Defender and third-party antivirus | Install drivers or updates from unofficial sources |
-| Runs entirely on your PC; connects only when you ask | Touch your passwords or System Restore |
+| Runs entirely on your PC; it only goes online when you ask and, once a day, to check for a new version (you can turn it off) | Touch your passwords or System Restore |
 
 ## Install in 3 steps
 
@@ -462,14 +506,14 @@ Light or dark theme, sculpture and density (Light, Normal, High), full or short 
 2. **SmartScreen:** if you see *"Windows protected your PC"*, click **More info → Run anyway**. Then confirm the Windows prompt (UAC): the engine needs administrator rights to examine and clean the system.
 3. Choose **Quick install**. Done.
 
-> **Already on 5.0 or newer?** Since 5.1, updates come **inside the app**, in one click, without the SmartScreen warning.
+> **Already have Kitsura?** From 5.1 on, updates come **inside the app**. If your version can't update itself, download the Setup above and install over it: your data, quarantine and History stay.
 
 **Requirements:** Windows 10 21H2 or later, or Windows 11, 64-bit, and Microsoft WebView2 (the Setup installs it if missing, with internet). Coming from Varredura (v4.x)? The Setup migrates your data and nothing is lost.
 
 To confirm the file is exactly what was published, compare the result below with the `.sha256` from the same Release (they must match):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v5.2.0.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v5.2.2.exe -Algorithm SHA256).Hash
 ```
 
 If it differs, don't run it: download it again and report it as described in [SECURITY.md](SECURITY.md).
