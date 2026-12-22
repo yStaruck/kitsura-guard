@@ -31,53 +31,6 @@
 
 </div>
 
-## Novo na 0.5.4
-
-- **Kitsura Guard por extenso** no cabeçalho, na janela, na abertura, na bandeja e no Setup.
-- **Acabamento novo:** fundo que some aos poucos, painéis com luz no alto e janelas com o fundo desfocado, iguais aos do [Kitsura Veil](https://github.com/yStaruck/kitsura-veil).
-- **Console com cor na margem** para cada tipo de linha.
-
-## Novo na 0.5.3
-
-- **Numeração de beta.** O Kitsura Guard ainda é beta, e a versão passa a dizer isso: a 0.5.3 vem depois da 5.2.3. Se você usa a 5.2.3 ou anterior, baixe a 0.5.3 uma vez por esta página; depois as atualizações voltam a chegar pelo aplicativo.
-
-## Novo na 5.2.3
-
-- **Ícone redesenhado em vetor:** a mesma arte, um pouco maior e sem os riscos brancos em volta do círculo.
-- **Atalho para o [Kitsura Veil](https://github.com/yStaruck/kitsura-veil)**, o aplicativo de rede e VPN da família. O menu abre o Veil ou baixa o instalador e confere o SHA-256.
-
-## Novo na 5.2.2
-
-- **Seu jogo fica.** O que parece jogo, mod ou programa em uso não vem mais marcado para sair. Uma última tela mostra o quê, de onde e por quê, e o aviso **Restaurar agora** traz de volta o que foi para a Lixeira ou a quarentena.
-- **Purificar sob medida** voltou a aplicar o que você marca (parava com erro na 5.2.0 e na 5.2.1).
-- **Abertura para ver inteira.** Cerca de 6 segundos em qualquer PC, com o console mostrando cada etapa. Um clique ou `Esc` pula.
-- **Reinstalar sem erro.** O Setup aceita a pasta com restos de uma desinstalação anterior.
-- **Console que explica.** Clique num aviso para saber o motivo e o que fazer; escolha outra tarefa e ela entra na fila.
-- **Esculturas refeitas.** Cor e volume próprios em cada peça, comandos correndo como num terminal e um scanner que acende o que já foi conferido. A **roda do mouse** aproxima; dois cliques voltam ao normal.
-
-## Novo na 5.2
-
-<table>
-<tr>
-<td width="48%"><img src="docs/img/abertura.webp" alt="A abertura: formas gigantes atravessam a tela e viram o selo 狐 e o ponto final de KITSURA; embaixo, um console mostra cada etapa, nos temas escuro e claro" width="100%"></td>
-<td>
-
-**Esculturas de código.** Mão, lírio vermelho e caveira feitos de comandos que brilham (`ls`, `ping`, `sfc`…), no marfim, ouro e vermelho da marca, com neon e uma sombra que gira junto.
-
-**Purificar sob medida.** Mede cada categoria, mostra quanto cada uma ocupa e só apaga o que você marcar.
-
-**Otimizar vai mais longe.** Liga o Modo de Jogo e, em PC de mesa, oferece desligar a hibernação. Os dois se desfazem pelo Histórico.
-
-**Varredura Rápida em 1 a 2 minutos**, e o motor inicia de um jeito que os antivírus não confundem com ameaça.
-
-**Ajuda › Enviar feedback** abre uma issue no GitHub com versão, Windows e antivírus já preenchidos.
-
-</td>
-</tr>
-</table>
-
-<sub>Tudo no [histórico de novidades](CHANGELOG.md).</sub>
-
 <div align="center">
 <img src="docs/img/esculturas.webp" alt="As três esculturas girando: caveira no tema escuro, lírio vermelho no claro e mão no escuro" width="100%">
 <br><sub>As esculturas giram devagar, reagem às tarefas e podem ser arrastadas ou aproximadas com a roda do mouse. Arte gerada em tempo real (WebGL2), sem vídeo.</sub>
@@ -199,6 +152,14 @@ Lê proteção, discos, estabilidade, drivers, Windows, desempenho e bateria, e 
 <img src="docs/img/configuracoes.webp" alt="Configurações: Geral, Aparência, Permissões, Dados e privacidade e Sobre" width="100%">
 
 Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura completa, curta ou desligada, **Iniciar com o Windows** e, em *Sobre*, as opções de **atualização** (tecla `,` ou o ⚙ da barra).
+</details>
+
+<details>
+<summary><b>Abertura</b> — cada etapa do início, à vista</summary>
+
+<img src="docs/img/abertura.webp" alt="A abertura: formas gigantes atravessam a tela e viram o selo 狐 e o ponto final de KITSURA; embaixo, um console mostra cada etapa, nos temas escuro e claro" width="100%">
+
+Leva cerca de 6 segundos e mostra o que está carregando. Um clique ou `Esc` pula; em Configurações dá para encurtar ou desligar.
 </details>
 
 
@@ -342,59 +303,10 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 </div>
 
-## New in 0.5.4
-
-- **The full Kitsura Guard name** in the header, window, opening, tray and Setup.
-- **New finish:** a background that fades out, panels lit from the top and dialogs over a blurred background, matching [Kitsura Veil](https://github.com/yStaruck/kitsura-veil).
-- **Colour-coded console:** each kind of line has its own colour in the margin.
-
-## New in 0.5.3
-
-- **Beta numbering.** Kitsura Guard is still in beta, and the version now says so: 0.5.3 comes after 5.2.3. If you run 5.2.3 or earlier, download 0.5.3 once from this page; after that, updates arrive inside the app again.
-
-## New in 5.2.3
-
-- **Icon redrawn as vector art:** same design, slightly larger, without the white marks around the circle.
-- **Shortcut to [Kitsura Veil](https://github.com/yStaruck/kitsura-veil)**, the family's network and VPN app. The menu opens Veil, or downloads its installer and checks the SHA-256.
-
-## New in 5.2.2
-
-- **Your game stays.** Anything that looks like a game, a mod or a program in use is no longer ticked for removal. A last screen shows what goes, from where and why, and **Restore now** brings back what went to the Recycle Bin or quarantine.
-- **Custom Purify** applies what you tick again (it stopped with an error in 5.2.0 and 5.2.1).
-- **An opening you can actually watch.** About 6 seconds on any PC, with a console showing each step. A click or `Esc` skips it.
-- **Reinstall without errors.** Setup accepts a folder with leftovers from a previous uninstall.
-- **A console that explains.** Click a warning to see why it matters and what to do; pick another task and it joins the queue.
-- **Sculptures reworked.** Each piece has its own color and depth, commands typing like a terminal and a scanner that lights up what was checked. The **mouse wheel** zooms in; a double click resets.
-
-## New in 5.2
-
-<table>
-<tr>
-<td width="48%"><img src="docs/img/abertura.webp" alt="The opening: giant shapes sweep across and fold into the 狐 seal and the full stop of KITSURA; below, a console shows each step, in dark and light themes" width="100%"></td>
-<td>
-
-**Code sculptures.** A hand, a red lily and a skull made of glowing command-line words (`ls`, `ping`, `sfc`…), in the brand's ivory, gold and red, with neon and a shadow that turns with them.
-
-**Purify, made to measure.** Measures every category, shows how much each one takes and deletes only what you tick.
-
-**Optimize goes further.** Turns Game Mode on and, on desktops, offers to turn hibernation off. Both can be undone from History.
-
-**Quick scan in 1 to 2 minutes**, and an engine launch antivirus software no longer mistakes for a threat.
-
-**Help › Send feedback** opens a GitHub issue with version, Windows and antivirus already filled in.
-
-</td>
-</tr>
-</table>
-
-<sub>Everything in the [changelog](CHANGELOG.md).</sub>
-
 <div align="center">
 <img src="docs/img/esculturas.webp" alt="The three sculptures spinning: the skull in the dark theme, the red lily in the light theme and the hand in the dark theme" width="100%">
 <br><sub>The sculptures spin slowly, react to tasks and can be dragged around or zoomed with the mouse wheel. Rendered live (WebGL2), not a video.</sub>
 </div>
-
-> The app interface is in Brazilian Portuguese for now. More languages are on the roadmap.
 
 ## Features
 
@@ -512,6 +424,14 @@ Reads protection, disks, stability, drivers, Windows, performance and battery, a
 <img src="docs/img/configuracoes.webp" alt="Settings: General, Appearance, Permissions, Data and privacy, and About" width="100%">
 
 Light or dark theme, sculpture and density (Light, Normal, High), full, short or no opening, **Start with Windows** and, under *About*, the **update** options (`,` key or the ⚙ in the bar).
+</details>
+
+<details>
+<summary><b>Opening</b> — every startup step in view</summary>
+
+<img src="docs/img/abertura.webp" alt="The opening: giant shapes sweep across and fold into the 狐 seal and the full stop of KITSURA; below, a console shows each step, in dark and light themes" width="100%">
+
+It takes about 6 seconds and shows what is loading. A click or `Esc` skips it; Settings can shorten it or turn it off.
 </details>
 
 
