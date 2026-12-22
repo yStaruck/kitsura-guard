@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.3 beta, gratuito, Windows 10 e 11." width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.4 beta, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
 
 **Scanner, limpador e otimizador do Windows que mostra tudo antes de agir e roda inteiro no seu PC.**
 
-<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.5.3 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.5.4 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Guard](https://github.com/yStaruck/kitsura-guard/releases/latest)
 
@@ -30,6 +30,12 @@
 <sub>[Instalar](#instalar-em-3-passos) · [Recursos](#recursos) · [FAQ](#perguntas-frequentes) · [Novidades](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## Novo na 0.5.4
+
+- **Kitsura Guard por extenso** no cabeçalho, na janela, na abertura, na bandeja e no Setup.
+- **Acabamento novo:** fundo que some aos poucos, painéis com luz no alto e janelas com o fundo desfocado, iguais aos do [Kitsura Veil](https://github.com/yStaruck/kitsura-veil).
+- **Console com cor na margem** para cada tipo de linha.
 
 ## Novo na 0.5.3
 
@@ -222,7 +228,7 @@ Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura compl
 Para conferir que o arquivo é exatamente o que foi publicado, compare o resultado abaixo com o `.sha256` da mesma Release (devem ser idênticos):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v0.5.3.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v0.5.4.exe -Algorithm SHA256).Hash
 ```
 
 Se for diferente, não abra: baixe de novo e avise pelo [SECURITY.md](SECURITY.md).
@@ -309,12 +315,12 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v0.5.3 beta, free, Windows 10 and 11." width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v0.5.4 beta, free, Windows 10 and 11." width="100%">
 </picture>
 
 **A Windows scanner, cleaner and optimizer that shows you everything before it acts, and runs entirely on your PC.**
 
-<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.5.3 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.5.4 beta"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Download Kitsura Guard](https://github.com/yStaruck/kitsura-guard/releases/latest)
 
@@ -335,6 +341,12 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 <sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback-1)</sub>
 
 </div>
+
+## New in 0.5.4
+
+- **The full Kitsura Guard name** in the header, window, opening, tray and Setup.
+- **New finish:** a background that fades out, panels lit from the top and dialogs over a blurred background, matching [Kitsura Veil](https://github.com/yStaruck/kitsura-veil).
+- **Colour-coded console:** each kind of line has its own colour in the margin.
 
 ## New in 0.5.3
 
@@ -529,7 +541,7 @@ Light or dark theme, sculpture and density (Light, Normal, High), full, short or
 To confirm the file is exactly what was published, compare the result below with the `.sha256` from the same Release (they must match):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v0.5.3.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v0.5.4.exe -Algorithm SHA256).Hash
 ```
 
 If it differs, don't run it: download it again and report it as described in [SECURITY.md](SECURITY.md).

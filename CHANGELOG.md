@@ -1,5 +1,11 @@
 # Novidades
 
+## 0.5.4: acabamento da família
+
+- **Kitsura Guard por extenso** no cabeçalho, na barra da janela, na abertura, na bandeja e no Setup.
+- **Acabamento novo** no fundo, nos painéis e nas janelas, igual ao do Kitsura Veil.
+- **Console** com uma cor na margem para cada tipo de linha.
+
 ## 0.5.3: numeração de beta
 
 - O Kitsura Guard ainda é beta, e a versão passa a dizer isso. A 0.5.3 vem depois da 5.2.3; as antigas mantêm o número com que saíram.
