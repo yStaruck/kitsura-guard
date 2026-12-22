@@ -12,6 +12,7 @@ O Kitsura Guard roda inteiro no seu PC:
   - o módulo Sistemas, quando você pede: lê o índice e o arquivo de somas (SHA-256) nos sites oficiais (releases.ubuntu.com, dl/download.fedoraproject.org, cdimage.debian.org, pub.linuxmint.io) e baixa a ISO pelo BITS do Windows; o WSL baixa a distribuição da lista oficial da Microsoft;
   - os sites oficiais que você abrir pelos links.
   - a **verificação de versão nova** (1x por dia, desligável em Configurações › Sobre): consulta a lista de Releases públicas em `api.github.com/repos/yStaruck/kitsura-guard` com um identificador genérico (`KitsuraGuard/<versão>`), sem nenhum dado seu. Se você aceitar atualizar, o instalador vem da página oficial do projeto e só roda se o SHA-256 publicado conferir. Instalado pela Microsoft Store, quem atualiza é a Store.
+  - a **consulta do Kitsura Veil** (1x por dia, no mesmo ajuste da anterior e só enquanto ele não estiver instalado): verifica em `api.github.com/repos/yStaruck/kitsura-veil` se há versão publicada, com o mesmo identificador genérico. O instalador só é baixado se você clicar.
 
 ## O que fica guardado, onde e por quanto tempo
 | Dado | Onde | Proteção | Por quanto tempo |

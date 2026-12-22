@@ -1,5 +1,10 @@
 # Novidades
 
+## 5.2.3: família
+
+- **Ícone redesenhado em vetor:** a mesma arte, um pouco maior, sem os riscos brancos e nítida de 16 a 1024 pixels.
+- **Atalho para o Kitsura Veil** no menu. Abre o Veil ou baixa o instalador oficial e confere o SHA-256.
+
 ## 5.2.2: seu jogo fica, e o que sair volta
 
 - **Jogos, mods e programas não vêm mais marcados** em Arquivos parados, pastas órfãs, limpeza de unidade e ameaças. Aparecem com um selo, e quem decide é você.

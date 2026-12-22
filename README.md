@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v5.2.2, gratuito, Windows 10 e 11." width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v5.2.3, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -33,6 +33,11 @@
 <sub>[Instalar](#instalar-em-3-passos) · [Recursos](#recursos) · [FAQ](#perguntas-frequentes) · [Novidades](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## Novo na 5.2.3
+
+- **Ícone redesenhado em vetor:** a mesma arte, um pouco maior e sem os riscos brancos em volta do círculo.
+- **Atalho para o [Kitsura Veil](https://github.com/yStaruck/kitsura-veil)**, o aplicativo de rede e VPN da família. O menu abre o Veil ou baixa o instalador e confere o SHA-256.
 
 ## Novo na 5.2.2
 
@@ -216,7 +221,7 @@ Tema claro ou escuro, escultura e densidade (Leve, Normal, Alta), abertura compl
 Para conferir que o arquivo é exatamente o que foi publicado, compare o resultado abaixo com o `.sha256` da mesma Release (devem ser idênticos):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v5.2.2.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v5.2.3.exe -Algorithm SHA256).Hash
 ```
 
 Se for diferente, não abra: baixe de novo e avise pelo [SECURITY.md](SECURITY.md).
@@ -312,7 +317,7 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v5.2.2, free, Windows 10 and 11." width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v5.2.3, free, Windows 10 and 11." width="100%">
 </picture>
 
 <picture>
@@ -328,6 +333,11 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 <sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback)</sub>
 
 </div>
+
+## New in 5.2.3
+
+- **Icon redrawn as vector art:** same design, slightly larger, without the white marks around the circle.
+- **Shortcut to [Kitsura Veil](https://github.com/yStaruck/kitsura-veil)**, the family's network and VPN app. The menu opens Veil, or downloads its installer and checks the SHA-256.
 
 ## New in 5.2.2
 
@@ -513,7 +523,7 @@ Light or dark theme, sculpture and density (Light, Normal, High), full, short or
 To confirm the file is exactly what was published, compare the result below with the `.sha256` from the same Release (they must match):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v5.2.2.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v5.2.3.exe -Algorithm SHA256).Hash
 ```
 
 If it differs, don't run it: download it again and report it as described in [SECURITY.md](SECURITY.md).
