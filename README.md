@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.4 beta, gratuito, Windows 10 e 11." width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA GUARD. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.4 beta, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English ▾](#english)</sub>
@@ -315,7 +315,7 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v0.5.4 beta, free, Windows 10 and 11." width="100%">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA GUARD. Windows security, cleanup that never deletes without asking, and light performance. v0.5.4 beta, free, Windows 10 and 11." width="100%">
 </picture>
 
 **A Windows scanner, cleaner and optimizer that shows you everything before it acts, and runs entirely on your PC.**
