@@ -9,10 +9,7 @@
 
 **Scanner, limpador e otimizador do Windows que mostra tudo antes de agir e roda inteiro no seu PC.**
 
-[![Última versão](https://img.shields.io/github/v/release/yStaruck/kitsura-guard?include_prereleases&style=for-the-badge&label=vers%C3%A3o&color=e8433a&labelColor=0b0e1a)](https://github.com/yStaruck/kitsura-guard/releases)
-[![Downloads](https://img.shields.io/github/downloads/yStaruck/kitsura-guard/total?style=for-the-badge&label=downloads&color=f5b942&labelColor=0b0e1a)](https://github.com/yStaruck/kitsura-guard/releases)
-[![Licença](https://img.shields.io/badge/licen%C3%A7a-Propriet%C3%A1ria_(gratuito)-a78bfa?style=for-the-badge&labelColor=0b0e1a)](EULA.md)
-![Windows](https://img.shields.io/badge/Windows-10_·_11-22d3ee?style=for-the-badge&logo=windows11&logoColor=white&labelColor=0b0e1a)
+<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.5.3"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Guard](https://github.com/yStaruck/kitsura-guard/releases/latest)
 
@@ -310,19 +307,20 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
 
 <div align="center">
 
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
+  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v0.5.3, free, Windows 10 and 11." width="100%">
+</picture>
+
 **A Windows scanner, cleaner and optimizer that shows you everything before it acts, and runs entirely on your PC.**
 
+<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/en/selos/versao.svg" alt="Version 0.5.3"></a> <a href="EULA.md"><img src="docs/img/topo/en/selos/licenca.svg" alt="Proprietary license, free to use"></a> <img src="docs/img/topo/en/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Download Kitsura Guard](https://github.com/yStaruck/kitsura-guard/releases/latest)
 
 <sub>Free · no account · no telemetry · **Microsoft Store: coming soon**</sub>
 
 <br>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/header.svg">
-  <img src="docs/img/topo/en/header.svg" alt="KITSURA. Windows security, cleanup that never deletes without asking, and light performance. v0.5.3, free, Windows 10 and 11." width="100%">
-</picture>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/en/m/stats.svg">
@@ -334,7 +332,7 @@ Software proprietário, de **uso gratuito**, pessoal ou comercial. Não é permi
   <img src="docs/img/hero.webp" alt="Kitsura Guard in action, with sample data: a scan from start to finish, the check before a file is removed, the light theme and the screens to install Windows and Linux" width="86%">
 </picture>
 
-<sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback)</sub>
+<sub>[Install](#install-in-3-steps) · [Features](#features) · [FAQ](#faq) · [What's new](CHANGELOG.md) · [Feedback](#feedback-1)</sub>
 
 </div>
 
