@@ -1,5 +1,11 @@
 # Novidades
 
+## 0.5.5: esculturas
+
+- **Escultura nas suas mãos:** o mouse vira mão sobre a peça e fecha ao segurar. O texto que aparecia por cima saiu.
+- **Giro sempre ligado:** a peça gira devagar mesmo com as animações do Windows desligadas. Para parar: Configurações, Animações, Reduzidas.
+- **Desinstalar em um PC ocupado:** se um arquivo ainda estiver preso, o desinstalador insiste em vez de deixar a pasta para trás.
+
 ## 0.5.4: acabamento da família
 
 - **Kitsura Guard por extenso** no cabeçalho, na barra da janela, na abertura, na bandeja e no Setup.
