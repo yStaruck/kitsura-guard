@@ -1,5 +1,11 @@
 # Novidades
 
+## 0.5.6: cabe em qualquer tela
+
+- **Tela pequena e escala alta:** a janela nunca nasce maior que a tela. Em 1366x768 a 125% ela ficava cortada. O aplicativo, o instalador e o desinstalador se ajustam ao trocar de monitor ou de resolução.
+- **Atualização:** resposta estranha do GitHub não vira mais "em dia", download cortado e arquivo reprovado são apagados e os erros saem em português.
+- O selo "NOVO" saiu do menu.
+
 ## 0.5.5: esculturas
 
 - **Escultura nas suas mãos:** o mouse vira mão sobre a peça e fecha ao segurar. O texto que aparecia por cima saiu.
