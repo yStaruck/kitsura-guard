@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/img/topo/m/header.svg">
-  <img src="docs/img/topo/header.svg" alt="KITSURA GUARD. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.6 beta, gratuito, Windows 10 e 11." width="100%">
+  <img src="docs/img/topo/header.svg" alt="KITSURA GUARD. Segurança do Windows, limpeza que nunca apaga sem perguntar e desempenho leve. v0.5.7 beta, gratuito, Windows 10 e 11." width="100%">
 </picture>
 
 <sub>**Português** · [English](README.en.md)</sub>
 
 **Scanner, limpador e otimizador do Windows que mostra tudo antes de agir e roda inteiro no seu PC.**
 
-<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.5.6 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
+<a href="https://github.com/yStaruck/kitsura-guard/releases"><img src="docs/img/topo/selos/versao.svg" alt="Versão 0.5.7 beta"></a> <a href="EULA.md"><img src="docs/img/topo/selos/licenca.svg" alt="Licença proprietária, uso gratuito"></a> <img src="docs/img/topo/selos/windows.svg" alt="Windows 10 · 11">
 
 ### [⬇ Baixar o Kitsura Guard](https://github.com/yStaruck/kitsura-guard/releases/latest)
 
@@ -189,7 +189,7 @@ Leva cerca de 6 segundos e mostra o que está carregando. Um clique ou `Esc` pul
 Para conferir que o arquivo é exatamente o que foi publicado, compare o resultado abaixo com o `.sha256` da mesma Release (devem ser idênticos):
 
 ```powershell
-(Get-FileHash .\KitsuraGuard-Setup-v0.5.6.exe -Algorithm SHA256).Hash
+(Get-FileHash .\KitsuraGuard-Setup-v0.5.7.exe -Algorithm SHA256).Hash
 ```
 
 Se for diferente, não abra: baixe de novo e avise pelo [SECURITY.md](SECURITY.md).

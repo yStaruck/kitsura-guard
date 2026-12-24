@@ -1,5 +1,12 @@
 # Novidades
 
+## 0.5.7: segurança
+
+- **Atualização recomendada para todos.** Um programa mal-intencionado que já estivesse no PC podia aproveitar o Kitsura para ganhar permissão de administrador. Isso foi fechado.
+- **Limpeza:** pastas temporárias que são atalhos para outro lugar são puladas, com aviso.
+- **Programas instalados só para o seu usuário** agora são removidos pelas Configurações do Windows, que o Kitsura abre.
+- **Atualizador:** o instalador é copiado para uma pasta que só administradores alteram, conferido ali e só então executado.
+
 ## 0.5.6: cabe em qualquer tela
 
 - **Tela pequena e escala alta:** a janela nunca nasce maior que a tela. Em 1366x768 a 125% ela ficava cortada. O aplicativo, o instalador e o desinstalador se ajustam ao trocar de monitor ou de resolução.
